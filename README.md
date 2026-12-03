@@ -1,1 +1,2 @@
-# DEMO_DEVOPSs
+Hello DevOps
+This is my Jenkins automatic build trigger practical.
