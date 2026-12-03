@@ -1,2 +1,2 @@
 Hello DevOps
-This is my Jenkins automatic build trigger practical.
+This is my Jenkins automatic build trigger practical
